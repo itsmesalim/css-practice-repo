@@ -1,0 +1,166 @@
+* {
+  font-size: 24px;
+}
+.act {
+  border: 1px solid red;
+}
+
+.mainFlex {
+  display: flex;
+  grid: auto auto / auto auto auto auto;
+  grid-gap: 10px;
+  background-color: green;
+  padding: 10px;
+}
+.gfgFlex {
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 25px 0;
+  font-size: 30px;
+}
+
+.mainGrid {
+  display: grid;
+  grid: auto auto / auto auto auto auto;
+  grid-gap: 10px;
+  background-color: green;
+  padding: 10px;
+}
+.gfgGrid {
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 25px 0;
+  font-size: 30px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  margin-top: 10px;
+  background-color: green;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  text-decoration: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+.containerFlex {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  border: 1px solid red;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.containerFlex div {
+  height: 120px;
+  width: 120px;
+  margin: 3px;
+  background: plum;
+  border: 1px solid sienna;
+}
+
+.containerFlexdiv {
+  display: flex;
+  flex-direction: row;
+  width: 70%;
+  height: 50vh;
+  border: 1px solid red;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.containerFlexdiv div {
+  margin: 3px;
+  background: plum;
+  border: 1px solid sienna;
+}
+
+#one1 {
+  height: 120px;
+  width: 120px;
+  align-self: flex-start;
+}
+
+#two2 {
+  height: 120px;
+  width: 120px;
+
+  align-self: center;
+}
+
+#three3 {
+  height: 120px;
+  width: 120px;
+  align-self: flex-end;
+}
+
+#four4 {
+  /* height: 120px; */
+  width: 120px;
+  align-self: stretch;
+}
+
+.containerG {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 120px 120px 120px;
+  grid-template-rows: auto;
+  border: 1px solid red;
+  gap: 10px;
+}
+
+.containerG div {
+  width: 120px;
+  height: 120px;
+  background: gold;
+}
+
+.containerGG {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 120px 120px 120px;
+  grid-template-rows: auto;
+  border: 1px solid red;
+  gap: 10px;
+}
+
+.containerGG div {
+  background: gold;
+
+  /* width: 120px; */
+  /* height: 120px;  */
+}
+
+#onegg {
+  background: green;
+  grid-row: 1/2;
+}
+
+#twogg {
+  background: red;
+  grid-column: 2/4;
+}
+
+#before::before {
+  content: "➜ "; /* Inserts a right arrow character and a space */
+  color: blue;
+  /* font-weight: bold; */
+}
+
+#after::after {
+  content: "➜ "; /* Inserts a right arrow character and a space */
+  color: blue;
+  /* font-weight: bold; */
+}

@@ -1,0 +1,3783 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning CSS</title>
+    <link rel="stylesheet" href="/styles/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/learn-css/style.css" />
+  </head>
+  <body>
+    <h3>CSS:</h3>
+    <span>
+      CSS stands for Cascading Style Sheet. it's the Language used to style an
+      HTML document. Håkon Wium Lie developed it on October 10, 1994.
+    </span>
+    <br /><br />
+
+    <table border="1" cellpadding="5" cellspacing="0">
+      <caption>
+        Difference b/w CSS1, CSS2 and CSS3
+      </caption>
+      <thead>
+        <tr>
+          <th>Parameter</th>
+          <th>CCS1</th>
+          <th>CSS2</th>
+          <th>CSS3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Release Year</td>
+          <td>1996</td>
+          <td>1998</td>
+          <td>1999 - present</td>
+        </tr>
+        <tr>
+          <td>Modules</td>
+          <td>No</td>
+          <td>Limited</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Selectors</td>
+          <td>Basic selectors</td>
+          <td>Advanced selectors</td>
+          <td>Even more advanced selectors</td>
+        </tr>
+        <tr>
+          <td>Layout Techniques</td>
+          <td>Box model, floats</td>
+          <td>Positioning, z-index</td>
+          <td>Flexbox, Grid, Multi-column layout</td>
+        </tr>
+        <tr>
+          <td>Media Queries</td>
+          <td>No</td>
+          <td>No</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Animations and Transitions</td>
+          <td>No</td>
+          <td>No</td>
+          <td>Yes</td>
+        </tr>
+      </tbody>
+    </table>
+    <br /><br />
+
+    <h3>CSS Syntax:</h3>
+    <span>
+      in the CSS syntax, we have selectors and declaration blocks. <br /><br />
+      <b>Selector:</b> can have any html tag <br /><br />
+      <b>Declaration block:</b> can have multple properties with values.
+      <br />
+
+      <pre>
+            Example:
+            p {
+                color: red;
+                text-align: center;
+            }
+        </pre
+      >
+    </span>
+
+    <h3>CSS Selector:</h3>
+    <span>
+      are used to select an element, class, id or universal selector to apply
+      styles.
+    </span>
+
+    <h3>Element Selector:</h3>
+    <span
+      >are used to select the name of element to apply the style. Example: p {
+      color: red; }
+    </span>
+
+    <h3>Id Selector:</h3>
+    <span>
+      are used to select a specific id to apply the style. Example: #para1 {
+      color: blue; }
+    </span>
+
+    <h3>Class Selector:</h3>
+    <span>
+      are used to select a specific class to apply the style. Example: .intro {
+      font-size: 20px; }
+    </span>
+
+    <h3>Universal Selector:</h3>
+    <span>
+      are used to select all the elements to apply the style. Example: * {
+      margin: 0; padding: 0; }
+    </span>
+
+    <h3>Grouping Selector:</h3>
+    <span>
+      are used to select multiple elements to apply the same style. Example: h1,
+      h2, p { text-align: center; }
+    </span>
+
+    <h3>How to add CSS:</h3>
+    <span>three ways to add css to an html page</span>
+    <ol>
+      <li>
+        <b>External CSS: </b
+        ><span
+          >we can add an external css file to the html page using the Link
+          element inside the head element. Example: &lt;link rel="stylesheet"
+          href="styles.css"&gt;
+        </span>
+      </li>
+      <br /><br />
+      <li>
+        <b>Internal CSS:</b>
+        <span
+          >we can add internal CSS directly within the style tags inside the
+          head element. Example: &lt;style&gt; p { color: green; }
+          &lt;/style&gt;
+        </span>
+      </li>
+      <br /><br />
+      <li>
+        <b>Inline CSS:</b>
+        <span>
+          we can add CSS directly to an element using the style attribute.
+          Example: &lt; p style="color: blue;"&gt;This is a paragraph with
+          inline CSS&lt;/p&gt;
+        </span>
+      </li>
+      <br /><br />
+    </ol>
+
+    <h3>CSS Comments:</h3>
+    <span>
+      are used to add notes or explanations within the CSS code. Comments are
+      ignored by the browser and do not affect the styling of the document.
+      Example: /* This is a comment */ </span
+    ><br /><br />
+
+    <h3>CSS Errors:</h3>
+    <span>
+      are mestake through which our css code will break or not work properly.
+      some common css errors are: <br /><br />
+
+      1. Missing semicolon (;) at the end of a declaration <br />
+      2. Incorrect property name <br />
+      3. Incorrect property value <br />
+      4. Missing opening ({) or closing (}) brace<br />
+      5. Using extra colones <br />
+    </span>
+
+    <h3>CSS Colors:</h3>
+    <span> their are multiple ways to define colors in css: <br /> </span>
+    <ol>
+      <li>
+        <h4>Named colors:</h4>
+        <span>
+          here we use predefined colors name like red, green, blue white etc
+          Example: <b>&lt;p style="color: blue"&gt;</b>
+
+          <p style="color: blue">
+            here I use the predefined name of color like blue
+          </p>
+        </span>
+      </li>
+      <br /><br />
+
+      <li>
+        <h4>RGB colors:</h4>
+        <span>
+          its the combination of red, green and blue colors which create
+          multiple colors. Example:
+          <b>&lt;p style="color: rgb(255, 0, 0)"&gt;</b>
+          <p style="color: rgb(255, 0, 0)">
+            here I use rgb to define the color red
+          </p>
+
+          here each color have its own value ranging from 0 to 255
+        </span>
+      </li>
+      <br /><br />
+
+      <li>
+        <h4>RGBA colors:</h4>
+        <span>
+          it's also the combination of red, green and blue colors with an
+          additional alpha value to define the opacity of the color. Example:
+          <b>&lt;p style="color: rgba(0, 0, 255, 0.5)"&gt;</b>
+          <p style="color: rgba(0, 255, 0, 0.5)">
+            here I use rgba to define the color green with 50% opacity
+          </p>
+          the alpha value ranges from 0 to 1.
+        </span>
+      </li>
+      <br /><br />
+
+      <li>
+        <h4>HEX colors:</h4>
+        <span>
+          it's a six-digit code that represents the red, green and blue
+          components of a color. Example:
+          <b>&lt;p style="color: #FF0000"&gt;</b>
+          <p style="color: #ff0000">
+            here I use HEX colors to define the color red
+          </p>
+          the first two digits represent red, the middle two represent green,
+          and the last two represent blue.
+        </span>
+      </li>
+      <br /><br />
+
+      <li>
+        <h4>HSL colors:</h4>
+        <span>
+          it's a color model that defines colors based on their hue, saturation,
+          and lightness. Example:
+          <b>&lt;p style="color: hsl(240, 100%, 50%)"&gt;</b>
+          <p style="color: hsl(240, 100%, 50%)">
+            here I use HSL to define the color blue
+          </p>
+          hue ranges from 0 to 360 degrees, saturation and lightness range from
+          0% to 100%.
+        </span>
+      </li>
+      <br /><br />
+    </ol>
+
+    <h3>CSS Backgrounds:</h3>
+
+    <span>
+      are used to apply background effects to an element. through deferent
+      properties like:
+      <br /><br />
+    </span>
+
+    <ol>
+      <li>
+        <h4>Background color property:</h4>
+        <span>
+          we can add a background color to an element using the background-color
+          property. Example:
+          <b>&lt;div style="background-color: lightblue;"&gt;</b>
+          <br /><br />
+          <div style="background-color: lightblue">
+            this div has a light blue background color
+          </div>
+        </span>
+      </li>
+
+      <li>
+        <h4>Background image property:</h4>
+        <span>
+          we can add a background image to an element using the background-image
+          property. Example:
+          <b
+            >&lt;div style="background-image: url('/images/cloud\
+            season.jpg');"&gt;</b
+          >
+          <br /><br />
+          <div
+            style="
+              background-image: url(&quot;/images/cloud\ season.jpg&quot;);
+              width: 150px;
+              height: 150px;
+            "
+          >
+            this div has a background image
+          </div>
+        </span>
+      </li>
+
+      <li>
+        <h4>Background repeat property:</h4>
+        <span>
+          we can control the repetition of the background image using the
+          background-repeat property. Example:
+          <b>
+            &lt;div style="background-image: url('/images/cloud\ season.jpg');
+            background-repeat: no-repeat/ repeat-x/ repeat-y/;"&gt;
+          </b>
+          <br /><br />
+          <div
+            style="
+              background-image: url(&quot;/images/cloud\ season.jpg&quot;);
+              background-repeat: repeat-x;
+              width: 300px;
+              height: 300px;
+            "
+          >
+            this div has a background image that now repeat just horezintaly.
+            but bydefult it will repeat.
+          </div>
+        </span>
+      </li>
+
+      <li>
+        <h4>Background position property:</h4>
+        <span>
+          we can control the position of the background image using the
+          background-position property. Example:
+          <b>
+            &lt;div style="background-image: url('/images/cloud\ season.jpg');
+            background-repeat: no-repeat; background-position: left/ center/
+            right/ top/ bottom/ top right/ top left/ top center;"&gt;
+          </b>
+          <br /><br />
+          <div
+            style="
+              background-image: url(&quot;/images/cloud\ season.jpg&quot;);
+              background-repeat: no-repeat;
+              background-position: top center;
+              width: 300px;
+              height: 300px;
+            "
+          >
+            this div has a background image that is positioned at the top center
+            of the div.
+          </div>
+        </span>
+      </li>
+
+      <br /><br />
+
+      <li>
+        <h4>Background attachment property:</h4>
+        <span>
+          we can control the scrolling behavior of the background image using
+          the background-attachment property. Example:
+          <b>
+            &lt;div style="background-image: url('/images/cloud\ season.jpg');
+            background-attachment: fixed; / scroll"&gt;
+          </b>
+          <br /><br />
+          <div
+            style="
+              background-image: url(&quot;/images/cloud\ season.jpg&quot;);
+              background-attachment: fixed;
+              width: 150px;
+              height: 150px;
+            "
+          >
+            this div has a background image that is fixed and does not scroll
+            with the content.
+          </div>
+        </span>
+      </li>
+      <br /><br />
+
+      <li>
+        <h4>Background shorthand property:</h4>
+        <span>
+          is use to set all the background properties in one lin. Example:
+          <b
+            >&lt;div style="background: url('/images/cloud\ season.jpg')
+            no-repeat center fixed;"&gt;
+          </b>
+          <br /><br />
+          <div
+            style="
+              background: url(&quot;/images/cloud\ season.jpg&quot;) repeat-x
+                center scroll;
+              width: 300px;
+              height: 300px;
+            "
+          >
+            this div has all the background properties set using the shorthand
+            property.
+          </div>
+        </span>
+      </li>
+    </ol>
+
+    <h3>CSS Borders</h3>
+    <span> are used to give the border to an element. </span>
+
+    <h4>border-style property:</h4>
+    <span>
+      spacifies what type of border you have apply to an element. their have
+      multiple types of borders like,
+      <b>
+        &lt;div style="border-style: solid / dotted / dashed / double / groove /
+        ridge / inset / outset / none;"&gt;
+      </b>
+      <br /><br />
+      <div style="border-style: solid">this is solid border</div>
+      <br />
+      <div style="border-style: dashed">This div has a dashed border.</div>
+      <br />
+      <div style="border-style: dotted">this is dotted border</div>
+      <br />
+      <div style="border-style: double">this is doubble border</div>
+      <br />
+      <div style="border-style: groove">this is groove border</div>
+      <br />
+      <div style="border-style: ridge">this is ridge border</div>
+    </span>
+    <br /><br />
+
+    <h4>border-width property:</h4>
+    <span>
+      are used to define the width of the border in pixel or with pre-defined
+      values like thin, medium and thick. Example
+      <b>
+        &lt;div style="border-style: solid; border-width: 2px/ thin/ medium/
+        thick;"&gt;
+      </b>
+      <br /><br />
+      <div style="border-style: solid; border-width: 8px">
+        this div has a 8px solid border.
+      </div>
+      <br />
+      <div style="border-style: dotted; border-width: thin">
+        this is div has a thin border width
+      </div>
+      <br />
+      <div style="border-style: dashed; border-width: medium">
+        this is div has a medium border width
+      </div>
+      <br />
+      <div style="border-style: solid; border-width: thick">
+        this is div with thick border width
+      </div>
+    </span>
+
+    <h4>border-color property:</h4>
+    <span>
+      are used to apply color on the border of an element. Example
+      <b>
+        &lt;div style="border-style: solid; border-color: red/ rgb(255, 0, 0)/
+        hsl(360, 40%, 70%)/ hex(#ff0000);"&gt;
+      </b>
+      <br /><br />
+      <div style="border-style: dashed; border-color: #00ff00">
+        this div has a green dashed border
+      </div>
+      <br />
+      <div style="border-style: dotted; border-color: rgb(0, 0, 255)">
+        this div has a blue dotted border
+      </div>
+      <br />
+      <div style="border-style: double; border-color: #ff00ff">
+        this div has a magenta double border
+      </div>
+    </span>
+    <br /><br />
+
+    <h4>border-side property:</h4>
+    <span>
+      are used to apply border only one side of an element like on top, bottom,
+      left or right. thier have some properties to disply only one side border
+      of an element.
+
+      <h4>border-top-style:</h4>
+      <span>
+        it apply the border only on top Example
+        <b>
+          &lt;div style=&quot;border-top-style: solid; border-top-width: 4px;
+          border-top-color: #000;&quot;&gt;</b
+        >
+        <br /><br />
+
+        <div
+          style="
+            border-top-style: solid;
+            border-top-width: 4px;
+            border-top-color: #000;
+          "
+        >
+          This div has a solid top border.
+        </div>
+      </span>
+
+      <h4>border-bottom-style:</h4>
+      <span
+        >it applies border only on bottom. Example
+        <b>
+          &lt;div style=&quot;border-bottom-style: dashed; border-bottom-width:
+          3px; border-bottom-color: #333;&quot;&gt;</b
+        >
+        <br /><br />
+
+        <div
+          style="
+            border-bottom-style: dashed;
+            border-bottom-width: 3px;
+            border-bottom-color: #333;
+          "
+        >
+          This div has a dashed bottom border.
+        </div>
+      </span>
+      <br /><br />
+
+      <h4>border-left-style:</h4>
+      <span
+        >it applies border only on left. Example
+        <b>
+          &lt;div style=&quot;border-left-style: dashed; border-left-width: 3px;
+          border-left-color: #333;&quot;&gt;</b
+        >
+        <br /><br />
+
+        <div
+          style="
+            border-left-style: solid;
+            border-left-width: 3px;
+            border-left-color: red;
+          "
+        >
+          This div has a dashed left border.
+        </div>
+      </span>
+      <br /><br />
+
+      <h4>border-right-style:</h4>
+      <span
+        >it applies border only on right. Example
+        <b
+          >&lt;div style=&quot;border-right-style: dashed; border-right-width:
+          3px; border-right-color: #333;&quot;&gt;</b
+        >
+        <br /><br />
+
+        <div
+          style="
+            border-right-style: solid;
+            border-right-width: 3px;
+            border-right-color: green;
+          "
+        >
+          This div has a solid right border.
+        </div>
+      </span>
+    </span>
+
+    <h4>border shorthand property:</h4>
+    <span>
+      here we creates all the above properties in one short line. Example
+      <b>&lt;div style="border: solid 2px #000 ;"&gt;</b>
+      <br /><br />
+
+      <div style="border: solid 2px blue">
+        This div has a solid border with shorthand property.
+      </div>
+    </span>
+    <br /><br />
+
+    <h4>border-radius property:</h4>
+    <span>
+      are used to round the border of an element in pixel. Example
+      <b
+        >&lt;div style="border-style: solid; border-width: 2px; border-color:
+        black; border-radius: 10px;"&gt;</b
+      >
+
+      <div
+        style="
+          border-style: solid;
+          border-width: 2px;
+          border-color: black;
+          border-radius: 10px;
+        "
+      >
+        This div has rounded corners using border-radius.
+      </div>
+    </span>
+    <br /><br />
+
+    <h3>CSS Margins:</h3>
+    <span>
+      are used to create space between elements. Example
+      <b>&lt;div style="margin: 20px;"&gt;</b> <br /><br />
+
+      <div style="background-color: #ff0000">
+        this div has no margin from each side
+      </div>
+      <div style="margin: 20px; background-color: #00ff00">
+        this div has 20 margin from each side
+      </div>
+    </span>
+
+    <h4>Margin properties:</h4>
+    <span>
+      <b>margin-top: </b>
+
+      <span
+        >are used to give margin from top only. Example
+        <b>&lt;div style="margin-top: 10px;"&gt;</b> <br /><br />
+
+        <div style="background-color: #ff0000">
+          this div has no margin from each side
+        </div>
+        <div style="margin-top: 10px; background-color: #00ff00">
+          this div take the margin from top only
+        </div>
+      </span>
+      <br /><br />
+
+      <b>margin-bottom: </b>
+
+      <span
+        >are used to give margin from bottom only. Example
+        <b>&lt;div style="margin-bottom: 10px;"&gt;</b> <br /><br />
+
+        <div style="background-color: #ff0000">
+          this div has no margin from each side
+        </div>
+        <div style="margin-bottom: 10px; background-color: #00ff00">
+          this div take the margin from bottom only
+        </div>
+      </span>
+      <br /><br />
+
+      <b>margin-left: </b>
+
+      <span
+        >are used to give margin from left only. Example
+        <b>&lt;div style="margin-left: 10px;"&gt</b>; <br /><br />
+
+        <div style="background-color: #ff0000">
+          this div has no margin from each side
+        </div>
+        <div style="margin-left: 10px; background-color: #00ff00">
+          this div take the margin from left only
+        </div>
+      </span>
+      <br /><br />
+
+      <b>margin-right: </b>
+
+      <span
+        >are used to give margin from right only. Example
+        <b>&lt;div style="margin-right: 10px;"&gt;</b> <br /><br />
+
+        <div style="background-color: #ff0000">
+          this div has no margin from each side
+        </div>
+        <div style="margin-right: 10px; background-color: #00ff00">
+          this div take the margin from right only
+        </div>
+      </span>
+      <br /><br />
+    </span>
+
+    <h3>CSS Padding:</h3>
+    <span>
+      are used to take the space between the content and the border of an
+      element. Example <b>&lt;div style="padding: 10px;"&gt;</b> <br /><br />
+
+      <div style="background-color: #4d5d91">this div has no padding</div>
+      <div style="padding: 10px; background-color: #ff00ea">
+        this div has padding of 10px on all sides
+      </div>
+    </span>
+
+    <h4>Padding properties:</h4>
+    <span>
+      <b>padding-top: </b>
+
+      <span>
+        are used to add space on top inside the element. Example
+        <b>&lt;div style="padding-top: 10px;"&gt;</b> <br /><br />
+
+        <div style="background-color: #4d5d91">this div has no padding</div>
+        <div style="padding-top: 10px; background-color: #ff00ea">
+          this div has padding on top only
+        </div>
+      </span>
+      <br /><br />
+
+      <b>padding-bottom: </b>
+
+      <span>
+        are used to add space at the bottom inside the element. Example
+        <b>&lt;div style="padding-bottom: 10px;"&gt;</b> <br /><br />
+
+        <div style="background-color: #4d5d91">this div has no padding</div>
+        <div style="padding-bottom: 10px; background-color: #ff00ea">
+          this div has padding on bottom only
+        </div>
+      </span>
+      <br /><br />
+
+      <b>padding-left: </b>
+
+      <span>
+        are used to add space on the left inside the element. Example
+        <b>&lt;div style="padding-left: 10px;"&gt;</b> <br /><br />
+
+        <div style="background-color: #4d5d91">this div has no padding</div>
+        <div style="padding-left: 10px; background-color: #ff00ea">
+          this div has padding on the left only
+        </div>
+      </span>
+      <br /><br />
+
+      <b>padding-right: </b>
+
+      <span
+        >are used to add space on the right inside the element. Example
+        <b>&lt;div style="padding-right: 10px;"&gt;</b> <br /><br />
+
+        <div style="background-color: #4d5d91">this div has no padding</div>
+        <div style="padding-right: 10px; background-color: #ff00ea">
+          this div has padding on the right only
+        </div>
+      </span>
+      <br /><br />
+    </span>
+
+    <h3>CSS hight property:</h3>
+    <span>
+      are used to give the hight to an alement. Example
+      <b>&lt;div style="height: 100px/ auto/ inherit;"&gt;</b> <br /><br />
+
+      <div style="background-color: #4d917d; height: 50px">
+        this div has a height of 50px
+      </div>
+      <div style="background-color: #8c00ff; height: 100px">
+        this div has a height of 100px
+      </div>
+    </span>
+
+    <h3>CSS width property:</h3>
+    <span>
+      are used to give the width to an element. Example
+      <b>&lt;div style="width: 100px/ 100%/ auto/ inherit;"&gt;</b> <br /><br />
+
+      <div style="background-color: #4d917d; width: 150px">
+        this div has a width of 150px
+      </div>
+      <div style="background-color: #8c00ff; width: 100%">
+        this div takes full width of its container
+      </div>
+      <div style="background-color: #ffa500; width: auto">
+        this div's width adjusts automatically to its content
+      </div>
+    </span>
+
+    <h4>CSS Box model:</h4>
+    <span>
+      are essentially a box that wraps arround every html element. that have 4
+      parts.
+      <ol>
+        <li>
+          <b>content: </b> The actual content of the element, such as text or
+          images.
+        </li>
+        <li>
+          <b>padding:</b> space between the content and the border, creating
+          inner spacing.
+        </li>
+        <li>
+          <b>border:</b> have between the padding and margin, defining the
+          element's boundary.
+        </li>
+        <li>
+          <b>margin:</b> space outside the border, separating the element from
+          other elements.
+        </li>
+      </ol>
+    </span>
+    <br /><br />
+
+    <h3>CSS Text:</h3>
+    <span>
+      that spacifies how to desplay text in the page. thier have multiple
+      properties of text.
+
+      <h4>Text color property:</h4>
+      <span>
+        are used to give color to text. Example
+        <b>&lt;p style="color: green;"&gt;</b>
+
+        <p style="color: green">this paragraph has green text</p>
+      </span>
+      <br /><br />
+
+      <h4>Text alignment property:</h4>
+      <span>
+        are used to align text within an element. Example
+        <b>&lt;p style="text-align: right/ left/ center/ justify;"&gt;</b>
+        <br /><br />
+        <div style="width: 50%; border: solid #00ff00">
+          <ul>
+            <li>
+              <b>right:</b>
+              <p style="text-align: right">
+                this paragraph is aligned to the right
+              </p>
+            </li>
+            <li>
+              <b>left:</b>
+              <p style="text-align: left">
+                this paragraph is aligned to the left
+              </p>
+            </li>
+            <li>
+              <b>center:</b>
+              <p style="text-align: center">this paragraph is centered</p>
+            </li>
+            <li>
+              <b>justify:</b>
+              <p style="text-align: justify">
+                this paragraph is justified, aligned to both sides. Stretches
+                the lines so that each line has equal width. Lorem ipsum dolor
+                sit amet consectetur adipisicing elit. Magni repudiandae odit
+                temporibus sint vel tempora dolores repellendus, ullam, incidunt
+                laudantium atque! Natus ipsum quo libero aliquam quae! Quidem,
+                inventore corrupti!
+              </p>
+            </li>
+          </ul>
+        </div>
+      </span>
+      <br /><br />
+
+      <h4>CSS Text Decoration property:</h4>
+      <span>
+        are used to draw a line on text with deferent style. Example
+        <b>
+          &lt;p style="text-decoration:
+          none/underline/overline/line-through;"&gt;
+        </b>
+        <br /><br />
+        <p style="text-decoration: none">this text has no decoration</p>
+        <p style="text-decoration: underline">this text is underlined</p>
+        <p style="text-decoration: overline">this text has a line above</p>
+        <p style="text-decoration: line-through">
+          this text has a line through it
+        </p>
+      </span>
+
+      <h4>text-decortion-color property:</h4>
+      <span
+        >are used to apply color to the decoration line. Example
+        <b
+          >&lt;p style="decoration: underline; text-decoration-color:
+          red;"&gt;</b
+        >
+        <br /><br />
+        <p style="text-decoration: underline; text-decoration-color: red">
+          this underline is red
+        </p>
+        <p style="text-decoration: line-through; text-decoration-color: blue">
+          this line through is blue
+        </p>
+      </span>
+      <br /><br />
+
+      <h4>text-decoration-style property:</h4>
+      <span>
+        are used to set the style of the decoration line. Example
+        <b
+          >&lt;p style="text-decoration-style: solid/dashed/dotted/wavy;"&gt;</b
+        >
+        <br /><br />
+        <p
+          style="
+            text-decoration: underline;
+            text-decoration-style: solid;
+            text-decoration-color: red;
+          "
+        >
+          this has a solid underline
+        </p>
+        <p
+          style="
+            text-decoration: underline;
+            text-decoration-style: dashed;
+            text-decoration-color: rgb(3, 114, 40);
+          "
+        >
+          this has a dashed underline
+        </p>
+        <p
+          style="
+            text-decoration: underline;
+            text-decoration-style: dotted;
+            text-decoration-color: rgb(0, 4, 255);
+          "
+        >
+          this has a dotted underline
+        </p>
+        <p
+          style="
+            text-decoration: underline;
+            text-decoration-style: wavy;
+            text-decoration-color: rgb(3, 209, 209);
+          "
+        >
+          this has a wavy underline
+        </p>
+      </span>
+      <br /><br />
+
+      <h4>text-transform property:</h4>
+      <span>
+        controls the capitalization of text. Example
+        <b
+          >&lt;p style="text-transform: uppercase/lowercase/capitalized;"&gt;</b
+        >
+        <br /><br />
+        <p style="text-transform: uppercase">this text is uppercase</p>
+        <p style="text-transform: lowercase">THIS TEXT IS LOWERCASE</p>
+        <p style="text-transform: capitalize">
+          this text has each word capitalized
+        </p>
+      </span>
+
+      <h4>text-spacing property:</h4>
+      <span>
+        thier have sveral ways to control text spacing.
+        <ol>
+          <li>
+            <b>text-indent: </b>Adds the indentation to the first line of the
+            paragraph. Example <b>&lt;p style="text-indent: 150px; &gt;</b>
+            <br /><br />
+            <p style="text-indent: 150px; width: 50%">
+              this paragraph has an indentation of 150 pixels on the first line
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni
+              repudiandae odit temporibus sint vel tempora dolores repellendus,
+              ullam, incidunt laudantium atque! Natus ipsum quo libero aliquam
+              quae! Quidem, inventore corrupti!
+            </p>
+          </li>
+          <br /><br />
+
+          <li>
+            <b>letter-spacing: </b>it apply the space between leters. Example
+            <b>&lt;p style="letter-spacing: 9px;"&gt;</b> <br /><br />
+            <p style="letter-spacing: 9px">
+              this paragraph has increased spacing between letters
+            </p>
+          </li>
+          <br /><br />
+
+          <li>
+            <b>word-spacing: </b>it apply the space between words
+            <b>&lt;p style="word-spacing: 10px;"&gt;</b>
+            <br /><br />
+            <p style="word-spacing: 10px">
+              this paragraph has increased spacing between words
+            </p>
+          </li>
+          <br /><br />
+
+          <li>
+            <b>line-height: </b>it apply the hight between two line of the
+            paragrph. Example <b>&lt;p style="line-hight: 10px;"&gt;</b>
+            <br /><br />
+            <p style="line-height: 30px; width: 50%">
+              this paragraph has a minimal line height, making lines very close.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni
+              repudiandae odit temporibus sint vel tempora dolores repellendus,
+              ullam, incidunt laudantium atque! Natus ipsum quo libero aliquam
+              quae! Quidem, inventore corrupti!
+            </p>
+          </li>
+          <br /><br />
+        </ol>
+      </span>
+    </span>
+
+    <h3>CSS Icons:</h3>
+    <span
+      >are used to add icons to the page is with an icon library like Font
+      Awsome, Bootstrap Icons or Google Icons
+    </span>
+    <br /><br />
+
+    <h3>CSS Positioning:</h3>
+    <span>
+      are used to control the placment of elements within the pag.
+      <h4>Position property:</h4>
+      <span>
+        we control the placment of element through postion property. thier have
+        some values like.
+        <ol>
+          <li>
+            <b>static value: </b>
+            <span>
+              is the default value. here the elements always positioned
+              according to the normal flow of page. Example
+              <b>
+                &lt;div style="position: static; border: 3px solid green; " &gt;
+              </b>
+
+              <div
+                style="
+                  position: static;
+                  border: 3px solid green;
+                  padding: 20px;
+                  width: 40%;
+                "
+              >
+                this div is positioned static
+              </div>
+            </span>
+          </li>
+          <br /><br />
+
+          <li>
+            <b>relative value: </b>
+            <span>
+              is used to move the element relative to its normal position.
+              Example
+              <b>
+                &lt;div style="position: relative; top: 10px; left: 400px;"&gt;
+              </b>
+              <br /><br />
+              <div
+                style="
+                  position: relative;
+                  top: 5px;
+                  left: 400px;
+                  border: 3px solid blue;
+                  padding: 20px;
+                  width: 40%;
+                "
+              >
+                this div is positioned relative
+              </div>
+            </span>
+          </li>
+          <br /><br />
+
+          <li>
+            <b>fixed value: </b>
+            <span>
+              positions the element relative to the viewport, remaining fixed
+              during the page scrolling. Example
+              <b>
+                &lt;div style="position: fixed; bottom: 10px; right: 0;"&gt;
+              </b>
+              <br /><br />
+              <div
+                style="
+                  position: static;
+                  bottom: 10px;
+                  right: 0;
+                  border: 3px solid purple;
+                  padding: 20px;
+                  width: 40%;
+                  text-align: end;
+                "
+              >
+                this div is fixed to the viewport
+              </div>
+            </span>
+          </li>
+          <br /><br />
+
+          <li>
+            <b>absolute value: </b>
+            <span>
+              positions the element relative to the nearest positioned value.
+              Example
+              <b
+                >&lt;div style="position: absolute; top: 50px; right:
+                20px;"&gt;</b
+              >
+              <br /><br />
+
+              <div
+                style="
+                  position: relative;
+                  top: 10px;
+                  border: 3px solid rgb(0, 255, 21);
+                  padding: 40px;
+                  width: 60%;
+                  height: 100px;
+                "
+              >
+                <div
+                  style="
+                    position: absolute;
+                    top: 10px;
+                    left: 10px;
+                    border: 3px solid red;
+                    padding: 30px;
+                    width: 40%;
+                  "
+                >
+                  this div is positioned absolutely
+                </div>
+              </div>
+            </span>
+          </li>
+          <br /><br />
+
+          <li>
+            <b>sticky value: </b>
+            <span>
+              positioned the element on top. Example
+              <b> &lt;div style="position: sticky; top: 0;"&gt; </b>
+              <br /><br />
+              <div
+                style="
+                  position: sticky;
+                  top: 0;
+                  border: 3px solid orange;
+                  padding: 20px;
+                  width: 40%;
+                "
+              >
+                this div is sticky to the top of the viewport
+              </div>
+
+              <div style="padding-bottom: 20px">
+                <p>Scroll back up to remove the stickyness!</p>
+                <p>
+                  Some text to enable scrolling.. Lorem ipsum dolor sit amet,
+                  illum definitiones no quo, maluisset concludaturque et eum,
+                  altera fabulas ut quo. Atqui causae gloriatur ius te, id agam
+                  omnis evertitur eum. Affert laboramus repudiandae nec et.
+                  Inciderint efficiantur his ad. Eum no molestiae voluptatibus.
+                </p>
+                <p>
+                  Some text to enable scrolling.. Lorem ipsum dolor sit amet,
+                  illum definitiones no quo, maluisset concludaturque et eum,
+                  altera fabulas ut quo. Atqui causae gloriatur ius te, id agam
+                  omnis evertitur eum. Affert laboramus repudiandae nec et.
+                  Inciderint efficiantur his ad. Eum no molestiae voluptatibus.
+                </p>
+                <p>
+                  Some text to enable scrolling.. Lorem ipsum dolor sit amet,
+                  illum definitiones no quo, maluisset concludaturque et eum,
+                  altera fabulas ut quo. Atqui causae gloriatur ius te, id agam
+                  omnis evertitur eum. Affert laboramus repudiandae nec et.
+                  Inciderint efficiantur his ad. Eum no molestiae voluptatibus.
+                </p>
+              </div>
+            </span>
+          </li>
+          <br /><br />
+        </ol>
+      </span>
+    </span>
+
+    <h3>CSS Z-index property:</h3>
+    <span>
+      are used to place an element over or under the other elements. Example
+      <b>&lt;div style="position: absolute; z-index: 10;"&gt;</b>
+      <br /><br />
+      <div
+        style="
+          position: relative;
+          bottom: 20;
+          border: 3px solid black;
+          padding: 80px;
+          width: 40%;
+        "
+      >
+        <div
+          style="
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            border: 3px solid blue;
+            background-color: #00ff00;
+            padding: 20px;
+            z-index: 1;
+            display: inline-block;
+          "
+        >
+          This div has z-index: 5
+        </div>
+        <div
+          style="
+            position: absolute;
+            top: 40px;
+            left: 40px;
+            border: 3px solid green;
+            background-color: rgb(255, 0, 0);
+            padding: 20px;
+            z-index: 10;
+            display: inline-block;
+          "
+        >
+          This div has z-index: 10
+        </div>
+      </div>
+    </span>
+
+    <h3>CSS display property:</h3>
+    <span>
+      control the display behavior of an element. Example
+      <b>
+        &lt;div style="display: none/ inline/ block/ inline-block/ flex/ grid; "
+        &gt;
+      </b>
+      <br /><br />
+
+      <span>
+        <p>disply flex</p>
+        <div
+          style="
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #cf1c1c;
+            width: 50%;
+          "
+        >
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 1</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 2</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 3</div>
+        </div>
+
+        <p>disply inline</p>
+        <div
+          style="
+            display: inline;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #cf1c1c;
+            width: 50%;
+          "
+        >
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 1</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 2</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 3</div>
+        </div>
+
+        <p>disply block</p>
+        <div
+          style="
+            display: block;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #cf1c1c;
+            width: 50%;
+          "
+        >
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 1</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 2</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 3</div>
+        </div>
+
+        <p>disply inline-block</p>
+        <div
+          style="
+            display: inline-block;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #cf1c1c;
+            width: 50%;
+          "
+        >
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 1</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 2</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 3</div>
+        </div>
+
+        <p>disply grid</p>
+        <div
+          style="
+            display: grid;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #cf1c1c;
+            width: 50%;
+          "
+        >
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 1</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 2</div>
+          <div style="border: 1px solid #000; padding: 10px">Flex Item 3</div>
+        </div>
+      </span>
+    </span>
+
+    <h3>Block-level elements:</h3>
+    <span>
+      that elements always start with new line and take the full width
+      available. like div, h1 - h6>, p, form, header, footer, section elements.
+    </span>
+    <br /><br />
+
+    <h3>Inline elements:</h3>
+    <span>
+      that elements doesn't starts with new line and take up the width which is
+      necessary. like span, a, img elements.
+    </span>
+    <br /><br />
+
+    <h3>CSS Flex-box property:</h3>
+    <span>
+      it's arranged the items horzintaly or verticaly within a container. it's
+      have in one-dimentional means we show the items in row or columns. thier
+      have some properties.
+
+      <ol>
+        <li>
+          <b>flex-direction property: </b>
+          <span>
+            are used to show the direction of items. Example
+            <b>
+              &lt;div style=" display: flex; flex-direction: row/ column/
+              row-revers/ column-revers &gt;
+            </b>
+
+            <div
+              style="
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+                padding: 10px;
+                border: 1px solid #cf1c1c;
+                width: 50%;
+              "
+            >
+              <p>flex-direction: row</p>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+            </div>
+            <br />
+
+            <div
+              style="
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                padding: 10px;
+                border: 1px solid #cf1c1c;
+                width: 50%;
+              "
+            >
+              <p>flex-direction: column</p>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+            </div>
+
+            <br />
+
+            <div
+              style="
+                display: flex;
+                flex-direction: row-reverse;
+                gap: 10px;
+                padding: 10px;
+                border: 1px solid #cf1c1c;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <p>flex-direction: row-revers</p>
+            </div>
+            <br />
+
+            <div
+              style="
+                display: flex;
+                flex-direction: column-reverse;
+                gap: 10px;
+                padding: 10px;
+                border: 1px solid #cf1c1c;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <p>flex-direction: column-reverse</p>
+            </div>
+          </span>
+        </li>
+        <br /><br />
+
+        <li>
+          <b>flex-wrap property: </b>
+          <span>
+            are used to spacify the item should wrap or not. Example
+            <b>
+              &lt;div style="display: flex; flex-direction: row; flex-wrap:
+              nowrap/ wrap/ wrap-reverse"&gl;
+            </b>
+
+            <p>flex-wrap: wrap;</p>
+            <div
+              style="
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 10px;
+                padding: 10px;
+                border: 1px solid #cf1c1c;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 4
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 5
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 6
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #8c00ff;
+                  padding: 10px;
+                "
+              >
+                Flex Item 7
+              </div>
+            </div>
+            <br />
+
+            <p>flex-wrap: wrap-reverse;</p>
+            <div
+              style="
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap-reverse;
+                gap: 10px;
+                padding: 10px;
+                border: 1px solid #cf1c1c;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #ff6347;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #ff6347;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #ff6347;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #ff6347;
+                  padding: 10px;
+                "
+              >
+                Flex Item 4
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #ff6347;
+                  padding: 10px;
+                "
+              >
+                Flex Item 5
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #ff6347;
+                  padding: 10px;
+                "
+              >
+                Flex Item 6
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #ff6347;
+                  padding: 10px;
+                "
+              >
+                Flex Item 7
+              </div>
+            </div>
+            <br />
+          </span>
+        </li>
+
+        <li>
+          <b> flex justify-content property: </b>
+          <span>
+            it's used to align the flex itoms horezintaly. Example
+            <b>
+              &lt; div style=" display: flex; justify-content: center/
+              flex-start/ flex-end/ space-around/ space-between/
+              space-evenly;"&gt;
+            </b>
+
+            <p>justify-content: flex-start</p>
+
+            <div
+              style="
+                display: flex;
+                justify-content: flex-start;
+                padding: 10px;
+                border: 1px solid #333;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item A
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item B
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item C
+              </div>
+            </div>
+
+            <p>justify-content: center</p>
+
+            <div
+              style="
+                display: flex;
+                justify-content: center;
+                padding: 10px;
+                border: 1px solid #333;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item A
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item B
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item C
+              </div>
+            </div>
+
+            <p>justify-content: flex-end</p>
+
+            <div
+              style="
+                display: flex;
+                justify-content: flex-end;
+                padding: 10px;
+                border: 1px solid #333;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item A
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item B
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item C
+              </div>
+            </div>
+
+            <p>justify-content: space-between</p>
+
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: 10px;
+                border: 1px solid #333;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item A
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item B
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item C
+              </div>
+            </div>
+
+            <p>justify-content: space-around</p>
+
+            <div
+              style="
+                display: flex;
+                justify-content: space-around;
+                padding: 10px;
+                border: 1px solid #333;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item A
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item B
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item C
+              </div>
+            </div>
+
+            <p>justify-content: space-evenly</p>
+
+            <div
+              style="
+                display: flex;
+                justify-content: space-evenly;
+                padding: 10px;
+                border: 1px solid #333;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item A
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item B
+              </div>
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2bbd2b;
+                  padding: 10px;
+                "
+              >
+                Flex Item C
+              </div>
+            </div>
+          </span>
+        </li>
+
+        <li>
+          <h4>CSS align-items property:</h4>
+          <span>
+            are used to arranged the elements vertically in a container. Example
+            <b>
+              &lt;div style="display: flex; hight: 200px; align-items: center/
+              flex-start/ flex-end/ stretch/ baseline/ normal"&gt;
+            </b>
+
+            <p>align-item: flex-start</p>
+            <div
+              style="
+                display: flex;
+                height: 100px;
+                align-items: flex-start;
+                border: 1px solid red;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 4
+              </div>
+            </div>
+
+            <p>align-item: center</p>
+            <div
+              style="
+                display: flex;
+                height: 100px;
+                align-items: center;
+                border: 1px solid red;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 4
+              </div>
+            </div>
+
+            <p>align-item: flex-end</p>
+            <div
+              style="
+                display: flex;
+                height: 100px;
+                align-items: flex-end;
+                border: 1px solid red;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 4
+              </div>
+            </div>
+
+            <p>align-item: stretch</p>
+            <div
+              style="
+                display: flex;
+                height: 100px;
+                align-items: stretch;
+                border: 1px solid red;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 1
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 2
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 10px;
+                "
+              >
+                Flex Item 4
+              </div>
+            </div>
+
+            <p>align-item: baseline</p>
+            <div
+              style="
+                display: flex;
+                height: 100px;
+                align-items: baseline;
+                border: 1px solid red;
+                width: 50%;
+              "
+            >
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 15px;
+                "
+              >
+                Flex Item 1
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 12px;
+                "
+              >
+                Flex Item 2
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 9px;
+                "
+              >
+                Flex Item 3
+              </div>
+
+              <div
+                style="
+                  border: 1px solid #000;
+                  background-color: #2e2bbd;
+                  padding: 6px;
+                "
+              >
+                Flex Item 4
+              </div>
+            </div>
+          </span>
+        </li>
+      </ol>
+    </span>
+
+    <h3>CSS Grid layout:</h3>
+    <span>
+      are used to create a two-dimensional grid-based layout with rows and
+      columns. thier have some properties of gird layout.
+
+      <ol>
+        <li>
+          <b> display property: </b> an element becomes a grid when it's display
+          property is set to grid. Example
+          <b> &lt;div style="display: grid &gt; </b>
+
+          <div style="display: grid; border: 1px solid red; width: 50%">
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 10px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 10px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 10px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 10px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> justify-content property: </b> it used to set the grid item
+          horizentaly. Example
+          <b>
+            &it;div style="justify-content:
+            flex-start|flex-end|center|space-between|space-around|space-evenly|initial|inherit;"&gt;
+          </b>
+
+          <p>justify-content: flex-start</p>
+
+          <div
+            style="
+              display: grid;
+              justify-content: flex-start;
+              border: 1px solid red;
+              width: 50%;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+
+          <p>justify-content: center</p>
+
+          <div
+            style="
+              display: grid;
+              justify-content: center;
+              border: 1px solid red;
+              width: 50%;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+
+          <p>justify-content: flex-end</p>
+
+          <div
+            style="
+              display: grid;
+              justify-content: flex-end;
+              border: 1px solid red;
+              width: 50%;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+
+          <p>justify-content: space-between</p>
+
+          <div
+            style="
+              display: grid;
+              justify-content: space-between;
+              border: 1px solid red;
+              width: 50%;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> align-content property: </b> it used to set the grid item
+          vertically. Example
+          <b>
+            &it;div style="align-content:
+            stretch|center|flex-start|flex-end|space-between|space-around|space-evenly|initial|inherit;"&gt;
+          </b>
+
+          <p>align-content: flex-start</p>
+
+          <div
+            style="
+              display: grid;
+              align-content: center;
+              border: 1px solid red;
+              width: 50%;
+              height: 200px;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> align-items property: </b> it used to specifies the default
+          alignment for items inside a flexbox or grid container . Example
+          <b>
+            &it;div style="align-items: normal|stretch|positional
+            alignment|flex-start|flex-end|baseline|initial|inherit;"&gt;
+          </b>
+
+          <p>align-items: normal</p>
+
+          <div
+            style="
+              display: grid;
+              align-items: normal;
+              border: 1px solid red;
+              width: 50%;
+              height: 200px;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> row-gap property: </b> it used to specifies gap between rows
+          inside a flexbox or grid container . Example
+          <b> &it;div style="row-gap: length|normal|initial|inherit;"&gt; </b>
+
+          <p>row-gap: normal</p>
+
+          <div
+            style="
+              display: grid;
+              row-gap: 5px;
+              border: 1px solid red;
+              width: 50%;
+              height: 200px;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> column-gap property: </b> it used to specifies gap between columns
+          inside a flexbox or grid container . Example
+          <b>
+            &it;div style="column-gap: length|normal|initial|inherit;"&gt;
+          </b>
+
+          <p>column-gap: normal</p>
+
+          <div
+            style="
+              display: grid;
+              column-gap: 50px;
+              row-gap: 5px;
+              border: 1px solid red;
+              width: 50%;
+              height: 200px;
+
+              grid-template-columns: repeat(3, 1fr);
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> gap property: </b> it's the shorthand of the row-gap and
+          column-gap . Example
+          <b> &it;div style="gap: row-gap column-gap|initial|inherit;"&gt; </b>
+
+          <p>gap: initial</p>
+
+          <div
+            style="
+              display: grid;
+              gap: 0 40px;
+              border: 1px solid red;
+              width: 50%;
+              height: 200px;
+
+              grid-template-columns: repeat(3, 1fr);
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> grid-template-rows property: </b> are use to spacify the number
+          hight of rows in a grid. Example
+          <b>
+            &it;div style="grid-template-rows:
+            none|auto|max-content|min-content|minmax()|length|percentage|fit-content()|repeat()|subgrid|initial|inherit;"&gt;
+          </b>
+
+          <p>grid-template-rows: initial</p>
+
+          <div
+            style="
+              display: grid;
+              grid-template-rows: 150px;
+              gap: 0 40px;
+              border: 1px solid red;
+              width: 50%;
+              height: 300px;
+
+              grid-template-columns: repeat(3, 1fr);
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> grid-template-columns property: </b> are use to spacify the number
+          width of columns in a grid. Example
+          <b>
+            &it;div style="grid-template-columns:
+            none|auto|max-content|min-content|minmax()|length|percentage|fit-content()|repeat()|subgrid|initial|inherit;"&gt;
+          </b>
+
+          <p>grid-template-columns: initial</p>
+
+          <div
+            style="
+              display: grid;
+              grid-template-rows: auto;
+              grid-template-columns: 300px;
+              gap: 0 40px;
+              border: 1px solid red;
+              width: 50%;
+              height: 200px;
+            "
+          >
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 1
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 2
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 3
+            </div>
+            <div
+              style="
+                border: 1px solid #000;
+                background-color: #7c9109;
+                padding: 5px;
+              "
+            >
+              Grid Item 4
+            </div>
+          </div>
+        </li>
+        <br /><br />
+      </ol>
+    </span>
+
+    <h1>Responsive Web Design:</h1>
+    <span>
+      the rule thorugh which we create our website responsive. which shows on
+      all devices smoothly. css medea queries are essential for creating
+      responsive web design.
+    </span>
+    <br /><br />
+
+    <h3>CSS Medea Queries:</h3>
+    <span>
+      are used to make our page is responsive. Example I want to change the
+      background-color of the div container for deferent devices. <br /><br />
+
+      <div class="container">
+        change the background-color in deferent device sizes.
+      </div>
+
+      <h4>Medea query Breakpoints:</h4>
+      <span>
+        are use to set the point that we want to change the behavior of our
+        website for different device sizes. Common breakpoints include: 768px
+        for tablets, 480px for smartphones, and 1024px for desktops.
+
+        <br /><br />
+
+        <style>
+          .container1 {
+            background-color: lightgray;
+            padding: 20px;
+          }
+
+          @media (max-width: 1024px) {
+            .container1 {
+              background-color: #00ff00;
+            }
+          }
+
+          @media (max-width: 768px) {
+            .container1 {
+              background-color: lightblue;
+            }
+          }
+
+          @media (max-width: 480px) {
+            .container1 {
+              background-color: lightcoral;
+            }
+          }
+        </style>
+
+        <div class="container1">
+          change the background-color in deferent device sizes.
+        </div>
+      </span>
+
+      <h4>Media Queries for Screen Orientation</h4>
+      <span>
+        use to change the behavior of a pag depending on the orientation of the
+        device screen (landscape or portrait). Example:
+        <br /><br />
+
+        <style>
+          .orientation-example {
+            padding: 20px;
+            background-color: pink;
+          }
+
+          @media (orientation: landscape) {
+            .orientation-example {
+              background-color: rgb(189, 189, 53);
+            }
+          }
+
+          @media (orientation: portrait) {
+            .orientation-example {
+              background-color: rgb(151, 67, 67);
+            }
+          }
+        </style>
+
+        <div class="orientation-example">
+          This background changes based on device orientation.
+        </div>
+      </span>
+
+      <h4>Common Breakpoints for all devises:</h4>
+      <span>
+        Extra small devices (phones, 600px and down) <br />
+        <b>@media screen and (max-width: 600px) {...} </b> <br /><br />
+        Small devices (portrait tablets and large phones, 600px and up) <br />
+        <b>@media screen and (min-width: 600px){...} </b> <br /><br />
+        Medium devices (landscape tablets, 768px and up) <br />
+        <b>@media screen and (min-width: 768px) {...} </b> <br /><br />
+        Large devices (laptops/desktops, 992px and up) <br />
+        <b>@media screen and (min-width: 992px) {...} </b> <br /><br />
+        Extra large devices (large laptops and desktops, 1200px and up) <br />
+        <b>@media screen and (min-width: 1200px) {...}</b><br /><br />
+
+        <style>
+          /* Example for normal devices */
+          .container2 {
+            padding: 20px;
+            background-color: pink;
+            font-size: 16px;
+          }
+          /* Example for extra small devices */
+          @media screen and (max-width: 600px) {
+            .container2 {
+              background-color: #4d5d91;
+              font-size: 14px;
+            }
+          }
+
+          /* Example for small devices and up */
+          @media screen and (min-width: 600px) {
+            .container2 {
+              background-color: #10c963;
+              font-size: 16px;
+            }
+          }
+
+          /* Example for medium devices and up */
+          @media screen and (min-width: 768px) {
+            .container2 {
+              background-color: #914d8e;
+              font-size: 18px;
+            }
+          }
+
+          /* Example for large devices and up */
+          @media screen and (min-width: 992px) {
+            .container2 {
+              background-color: #dfd112;
+              font-size: 20px;
+            }
+          }
+
+          /* Example for extra large devices and up */
+          @media screen and (min-width: 1200px) {
+            .container2 {
+              background-color: #c2151e;
+              font-size: 22px;
+            }
+          }
+        </style>
+
+        <div class="container2">
+          This background changes based on device screen.
+        </div>
+      </span>
+    </span>
+    <br /><br />
+
+    <h3>CSS Units:</h3>
+    <span>
+      are used to define the length and size of a value like width, height,
+      padding, margin, and font-size. thier are two types of units to define.
+
+      <ol>
+        <li>
+          <b> absolute units: </b>
+          <span>
+            that units have fixed value. mean its not change thier behavior if
+            we change the size of screen.
+
+            <h4>Examples of Absolute Units:</h4>
+            <ul>
+              <li>
+                px (pixels): fixed size units, widely used for precise control
+              </li>
+              <li>pt (points): typically used for print layout</li>
+              <li>
+                cm (centimeters) and in (inches): physical device measurements
+              </li>
+              <li>mm (millimeters): precise measurements, mainly for print</li>
+            </ul>
+          </span>
+        </li>
+
+        <br /><br />
+
+        <li>
+          <b> relative units: </b>
+          <span>
+            it's depend on another element or window lingth like it change thier
+            behavior according to the change size. if we chnage the size of the
+            pag or parent element it will be changed.
+
+            <h4>Examples of Relative Units:</h4>
+            <ul>
+              <li>
+                em: relative to the font size of the parent element or window
+              </li>
+              <li>
+                rem: relative to the root element (HTML) font size not the
+                parent size
+              </li>
+              <li>vw (viewport width): relative to the viewport width.</li>
+              <li>vh (viewport height): relative to viewport height</li>
+              <li>% (percentage): relative to the parent element's size</li>
+            </ul>
+          </span>
+        </li>
+      </ol>
+
+      <div
+        style="
+          width: 970px;
+          border: 1px solid green;
+          padding: 10px;
+          font-size: 2em;
+        "
+      >
+        here I give the width of the div as 970 pixels. which is an absolute
+        value. and thier font-size is 2em.
+      </div>
+
+      <div style="width: 80%; border: 1px solid rgb(0, 30, 128); padding: 10px">
+        here I give the width of the div as 80%. which is a relative value.
+      </div>
+    </span>
+    <br /><br />
+
+    <div class="parent">
+      <div class="child1">Child 1</div>
+      <div class="child2">Child 2</div>
+    </div>
+    <br /><br />
+
+    <ol>
+      <li>
+        <ul>
+          <li>Mobile: 320px – 480px</li>
+          <li>Tablets: 481px – 768px</li>
+          <li>Small laptops: 769px – 1024px</li>
+          <li>Desktops: 1025px – 1200px</li>
+          <li>Large screens/TV: 1201px and above</li>
+        </ul>
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone SE (1st, 5th Generation 2016) models: </b> are used the
+        breakpoint from (@media (min-width: 320px) and (max-width: 567px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 6, 7, 8, and SE (2nd/3rd Gen) models: </b> are used the
+        breakpoint from (@media (min-width: 375px) and (max-width: 667px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone X, XS, 11 Pro, 12/13 mini models: </b> are used the
+        breakpoint from (@media (min-width: 375px) and (max-width: 812px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 12 Pro models: </b> are used the breakpoint from (@media
+        (min-width: 390px) and (max-width: 844px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 12 Pro Max models: </b> are used the breakpoint from (@media
+        (min-width: 428px) and (max-width: 926px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 14 models: </b> are used the breakpoint from (@media
+        (min-width: 390px) and (max-width: 844px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 14 Pro models: </b> are used the breakpoint from (@media
+        (min-width: 393px) and (max-width: 852px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 14 Plus models: </b> are used the breakpoint from (@media
+        (min-width: 428px) and (max-width: 926px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 14 Pro Max models: </b> are used the breakpoint from (@media
+        (min-width: 430px) and (max-width: 932px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 15 models: </b> are used the breakpoint from (@media
+        (min-width: 393px) and (max-width: 852px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 15 Pro models: </b> are used the breakpoint from (@media
+        (min-width: 393px) and (max-width: 852px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 15 Plus models: </b> are used the breakpoint from (@media
+        (min-width: 430px) and (max-width: 932px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 15 Pro Max models: </b> are used the breakpoint from (@media
+        (min-width: 430px) and (max-width: 932px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 16 models: </b> are used the breakpoint from (@media
+        (min-width: 393px) and (max-width: 852px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 16 Plus models: </b> are used the breakpoint from (@media
+        (min-width: 430px) and (max-width: 932px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 16 Pro models: </b> are used the breakpoint from (@media
+        (min-width: 402px) and (max-width: 874px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPhone 16 Pro Max models: </b> are used the breakpoint from (@media
+        (min-width: 440px) and (max-width: 956px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Ipad Mini(6th Gen) models: </b> are used the breakpoint from (@media
+        (min-width: 768px) and (max-width: 1024px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPad (9th Gen) models: </b> are used the breakpoint from (@media
+        (min-width: 810px) and (max-width: 1080px))
+      </li>
+      <br /><br />
+      <li>
+        <b> iPad (10th, 11th Pro Gen) models: </b> are used the breakpoint from
+        (@media (min-width: 820px) and (max-width: 1180px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Samsung Galaxy S20 Series (S21, S22, S23, S24) models: </b> are used
+        the breakpoint from (@media (min-width: 360px) and (max-width: 412px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Samsung Galaxy S20 Ultra Series models: </b> are used the breakpoint
+        from (@media (min-width: 412px) and (max-width: 915px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Samsung Galaxy S8+ Series models: </b> are used the breakpoint from
+        (@media (min-width: 360px) and (max-width: 740px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Samsung Galaxy Tab S Series models: </b> are used the breakpoint
+        from (@media (min-width: 800px) and (max-width: 960px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Samsung Galaxy Note 9 models: </b> are used the breakpoint from
+        (@media (min-width: 414px) and (max-width: 846px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Small Tablet (small iPads and small Android tablets): </b> are used
+        the breakpoint from (@media (min-width: 600px) and (max-width: 840px))
+      </li>
+      <br /><br />
+      <li>
+        <b> Medium Tablet (Medium iPads and Medium Android tablets): </b> are
+        used the breakpoint from (@media (min-width: 840px) and (max-width:
+        1024px))
+      </li>
+      <br /><br />
+      <li>
+        <b>
+          Large Tablet / Desktop (iPads Pro, large Android tablets, laptops,
+          desktops):
+        </b>
+        are used the breakpoint from (@media (min-width: 1024px) and (max-width:
+        1200px))
+      </li>
+      <br /><br />
+    </ol>
+
+    <br /><br />
+
+    <h3>2D and 3D:</h3>
+    <span>
+      2D (two-dimensional) shapes are flat with height and width, while 3D
+      (three-dimensional) shapes are solid with height(lambai), width(chawrrai),
+      and depth(Gehrai).
+    </span>
+    <br /><br />
+
+    <h3>CSS 2D transform:</h3>
+    <span>
+      are used to move, rotate, scale, and skew elements in a 2D space. thier
+      are some functions of 2D transform like:
+      <ol>
+        <li>
+          <b> translate(): </b> it used to move an element from its current
+          position. Example
+          <b> &it;div style="transform: translate(x-axis, y-axis);"&gt; </b>
+        </li>
+        <li>
+          <b> rotate(): </b> it used to rotate an element around a fixed point.
+          Example
+          <b> &it;div style="transform: rotate(angle);"&gt; </b>
+        </li>
+        <li>
+          <b> scale(): </b> it used to resize an element. Example
+          <b> &it;div style="transform: scale(x-factor, y-factor);"&gt; </b>
+        </li>
+        <li>
+          <b> skew(): </b> it used to skew(tircha) an element. Example
+          <b> &it;div style="transform: skew(x-angle, y-angle);"&gt; </b>
+        </li>
+      </ol>
+
+      <div
+        style="display: flex; gap: 10px; height: 300px; border: 1px solid black"
+      >
+        <div style="border: 1px solid green; width: 20%">
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background-color: red;
+              transform: translate(20px, 40px);
+              color: #e9e1e1;
+            "
+          >
+            This div is translated 50px to the right and 40px down.
+          </div>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            border: 1px solid green;
+            width: 20%;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background-color: blue;
+              transform: rotate(60deg);
+              color: #e9e1e1;
+            "
+          >
+            This div is rotated 60 degrees.
+          </div>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            border: 1px solid green;
+            width: 25%;
+            justify-content: space-evenly;
+            align-items: center;
+          "
+        >
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background-color: green;
+              transform: scale(1.2, 1.5);
+              color: #e9e1e1;
+            "
+          >
+            This div is scaled 1.2 times horizontally and 1.5 times vertically.
+          </div>
+
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background-color: green;
+              transform: scale(0.9, 0.6);
+              color: #e9e1e1;
+            "
+          >
+            This div is scaled 1.8 times horizontally and 0.5 times vertically.
+          </div>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            border: 1px solid green;
+            width: 25%;
+            justify-content: space-evenly;
+            align-items: center;
+          "
+        >
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background-color: purple;
+              transform: skew(20deg, 10deg);
+              color: #e9e1e1;
+            "
+          >
+            This div is skewed 20 degrees on the X-axis and 10 degrees on
+            Y-axis.
+          </div>
+        </div>
+      </div>
+    </span>
+
+    <h3>CSS Pseudo elements:</h3>
+    <span>
+      are used to style spacified part of an elements. Example
+      <b> &lt; p::first-line { font-weight: bold; } &gt;</b>
+
+      <p>This is a paragraph. The first line of this paragraph will be bold.</p>
+      <br /><br />
+
+      Thier have some pseudo elements like :
+
+      <ol>
+        <li><b> ::before </b> — inserts content before an element. like</li>
+        <a href="#" id="before">Link Text</a>
+        <li><b> ::after </b> — inserts content after an element.</li>
+        <a href="#" id="after">Link Text</a>
+        <li>
+          <b> ::first-line </b> — styles the first line of an element's content.
+        </li>
+        <li>
+          <b> ::first-letter </b> — styles the first letter of an element's
+          content.
+        </li>
+      </ol>
+
+      <p class="pseudostyle">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur
+        debitis, dolorem officiis minima quis neque doloribus eos culpa. Quo
+        dolorum, dolore eaque nobis ipsam in. Tempora culpa porro reprehenderit
+        itaque. dolor sit amet consectetur adipisicing elit. Consequuntur
+        debitis, dolorem officiis minima quis neque doloribus eos culpa. Quo
+        dolorum, dolore eaque nobis ipsam in. Tempora culpa porro reprehenderit
+        itaque.
+      </p>
+    </span>
+    <br /><br />
+
+    <h3>CSS pseudo classes:</h3>
+    <span>
+      are add to a selector to define style for a spacial state of an element.
+      Example
+
+      <b> &lt; a:hover { background-color: yellow; } &gt;</b>
+
+      <a href="#" target="_blank" id="alink"> Click me</a> <br /><br />
+
+      thier have some pseudo classes like :
+
+      <ol>
+        <li id="linkpseudo">
+          <b>:link</b>— at applies the styling to &lt;a&gt; tag. Example a:link{
+          color: blue; }.
+
+          <a
+            href="https://www.w3schools.com/css/css3_2dtransforms.asp"
+            target="_blank"
+            >here I use :link pseudoclass</a
+          >
+        </li>
+        <br /><br />
+
+        <li id="hoverpseudo">
+          <b> :hover </b> — applies when the user pointing mouse on element.
+          Example a:hover{ color: red; }.
+          <!-- <input type="text" class="iputcluass"> -->
+          <a
+            href="https://www.w3schools.com/css/css3_2dtransforms.asp"
+            target="_blank"
+          >
+            here I use :hover pseudoclass
+          </a>
+        </li>
+        <br /><br />
+
+        <li id="visitedpseudo">
+          <b> :visited </b> — applies to links that the user has already
+          visited. Example a:visited{ color: green; }.
+          <a
+            href="https://www.w3schools.com/css/css3_2dtransforms.asp"
+            target="_blank"
+          >
+            here I use :visited pseudoclass
+          </a>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> :active </b> — applies when I press the element before clicked.
+          Example button:active{color: yello}
+          <button>Click Me</button>
+        </li>
+        <br /><br />
+
+        <li id="focusseudo">
+          <b> :focus </b> — applies when the element has clicked. Example
+          input:focus{border: red}
+          <input type="text" placeholder="Click Me to Focus" />
+        </li>
+        <br /><br />
+
+        <li id="checkedpseudo">
+          <b> :checked </b> — applies to radio buttons or checkboxes when they
+          are selected. Example input:checked{background-color: lightblue;}
+
+          <input type="checkbox" id="subscribe" name="subscribe" />
+          <label for="subscribe"> checkbox1 </label>
+
+          <input type="checkbox" id="subscribe" name="subscribe" />
+          <label for="subscribe"> checkbox2 </label>
+
+          <input type="checkbox" id="subscribe" name="subscribe" />
+          <label for="subscribe"> checkbox3</label>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> :first-child </b> — applies to an element that is the first child
+          of its parent. example p:firstchilde{ color: red; }.
+
+          <ul id="first">
+            <li>voluptates. Quis quia explicabo reprehenderit.</li>
+            <li>Lorem ipsum dolor sit amet consectetur</li>
+            <li>adipisicing elit. Optio quis voluptatibus</li>
+            <li>dolorem voluptates. Maiores amet, fuga ea voluptatem</li>
+          </ul>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> :last-child </b> — applies to the last child of its parent.
+          Example p:lastchilde{ color: blue; }.
+
+          <ul id="last">
+            <li>voluptates. Quis quia explicabo reprehenderit.</li>
+            <li>Lorem ipsum dolor sit amet consectetur</li>
+            <li>adipisicing elit. Optio quis voluptatibus</li>
+            <li>dolorem voluptates. Maiores amet, fuga ea voluptatem</li>
+          </ul>
+        </li>
+        <br /><br />
+
+        <li>
+          <b> :nth-child(n) </b> — applies to the nth child of its parent.
+          Example p:nthchilde{ color: green; }.
+
+          <ul id="nth">
+            <li>voluptates. Quis quia explicabo reprehenderit.</li>
+            <li>Lorem ipsum dolor sit amet consectetur</li>
+            <li>adipisicing elit. Optio quis voluptatibus</li>
+            <li>dolorem voluptates. Maiores amet, fuga ea voluptatem</li>
+          </ul>
+        </li>
+        <br /><br />
+        <div class="main-card">
+          <div class="card">
+            <img
+              src="/images/tea caffy.webp"
+              alt="salim ullah"
+              style="width: 100%; height: auto"
+            />
+            <div class="card-body">
+              <h1 class="title">Caffy Badilico</h1>
+              <span class="star">
+                <i class="fa-solid fa-star"></i>
+                <!-- <img src="/icons/star-rating3.png" alt="star-rating" /> -->
+                <p>4.5 (413)</p>
+              </span>
+
+              <span id="italian"> $ Italian, Cafe </span>
+
+              <p id="description">
+                Lorem ipsum dolor sit amet, elit. Quam magni quae dolore error
+                natus esse, Officia neque
+              </p>
+
+              <hr />
+
+              <h4>Tonight,s Availability</h4>
+
+              <div class="time-buttons">
+                <button id="button1">5:30 PM</button>
+                <button id="button2">7:30 PM</button>
+                <button id="button3">8:00 PM</button>
+                <button id="button4">9:00 PM</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <li>
+          <b>:only-child </b> — applies when an element is the only child of its
+          parent mean their have no other child. Example li:only-child { color:
+          purple; }.
+
+          <ul id="only">
+            <li>only child example content.</li>
+          </ul>
+        </li>
+        <br /><br />
+
+        <li>
+          <b>:empty</b> — applies when an element has no content. Example
+          div:empty { height: 100px; width: 100px; background-color: lightgray;
+          }. <br />
+
+          <div></div>
+        </li>
+      </ol>
+    </span>
+
+    <input type="text" class="act" />
+    <br /><br />
+
+    <div>
+      <h1>Flex Box vs Grid</h1>
+      <p>
+        <b>Flex-box: </b>is a one-dimentional layout system with row or column.
+        <br /><br />
+        it,s build responsive web pages and organize elements easily.
+        <br /><br />
+        Use Flexbox when you’re arranging items in a line.
+        <br /><br />
+        It’s used for navbars, button groups, Form Groups, aligning items within
+        a section, distributing elements evenly, or aligning items in a card.
+        <br /><br />
+        mainly it,s used for buttons, menus and cards. <br /><br />
+
+        It allows items to grow, shrink, and wrap based on their content and
+        available space. <br /><br />
+
+        'Tab Atkins Jr' proposed the idea of a Flex layout in 2008. <br /><br />
+        In 2013, Atkins re-wrote the flexbox to add some new specifications like
+        <br /><br />
+        divide the Flexbox’s abilities in deferent parts, <br /><br />
+        improved the algorithm, <br /><br />
+        increased Flexbox’s efficiency. <br /><br />
+        it,s faster for simple layouts
+      </p>
+      <div class="mainFlex">
+        <div class="gfgFlex">Home</div>
+        <div class="gfgFlex">Read</div>
+        <div class="gfgFlex">Write</div>
+        <div class="gfgFlex">About Us</div>
+        <div class="gfgFlex">Contact Us</div>
+        <div class="gfgFlex">Privacy Policy</div>
+      </div>
+
+      <p>Navigation bar</p>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Address</a></li>
+          <li><a href="#">Form</a></li>
+        </ul>
+      </nav>
+
+      <b>properties of flexbox</b><br /><br />
+
+      <span><b>display: "flex"</b>: show the element in flex mode.</span>
+      <br /><br />
+
+      <span>
+        <b>flex-direction: row | column;</b>: the items direction have row or
+        columns.
+      </span>
+      <br /><br />
+
+      <span>
+        <b>flex-wrap: wrap | nowrap| wrap-reverse;</b>: wrap the elements or
+        show in same line using nowrap or have reverse using reverse-wrap.
+      </span>
+      <br /><br />
+
+      <span>
+        <b>
+          justify-content: flex-start | flex-end | center | space-between |
+          space-around
+        </b>
+        : set the elements vertically start, center, end, space-between and
+        space-around.
+      </span>
+      <br /><br />
+
+      <span>
+        <b>
+          align-items:
+          normal|stretch|flex-start|flex-end|baseline|initial|inherit;
+        </b>
+        : set the elements horezintaly start, center, end baseline etc.</span
+      >
+
+      <div class="containerFlex">
+        <div id="one">1</div>
+        <div id="two">2</div>
+        <div id="three">3</div>
+        <div id="four">4</div>
+        <div id="five">5</div>
+        <div id="six">6</div>
+        <div id="seven">7</div>
+        <div id="eight">8</div>
+        <div id="nine">9</div>
+        <div id="ten">10</div>
+        <div id="eleven">11</div>
+        <div id="twele">12</div>
+        <div id="thirteen">13</div>
+      </div>
+      <br /><br />
+
+      <span>
+        <b> align-self: flex-start | flex-end | center | stretch </b> : here
+        each element do set yourself in start, center end and stritch.
+      </span>
+      <br /><br />
+
+      <div class="containerFlexdiv">
+        <div id="one1">1</div>
+        <div id="two2">2</div>
+        <div id="three3">3</div>
+        <div id="four4">4</div>
+      </div>
+    </div>
+
+    <div>
+      <p>
+        <b>Grid: </b>is a two-dimensional layout system with rows and columns.
+        <br /><br />
+        it,s used to putting the elements exactly where you want them in the
+        cells.<br /><br />
+        It provides a structured grid system for placing and sizing elements
+        within a defined area. <br /><br />
+        it,s Suitible for creating complex page layouts, defining main content
+        areas, sidebars, headers, and footers. <br /><br />
+        Grid is perfect for full-page layouts, image galleries, Product Grids,
+        Forms with Complex Alignment and dashboards
+        <br /><br />
+        Use Grid when you need to place things in rows and columns. <br /><br />
+        CSS Grid was created by Phil Cupp, Markus Mielke, and Alex Mogilevsky at
+        Microsoft in 2011. <br /><br />
+        it,s less in performance due to very complex grids.
+      </p>
+
+      <div class="mainGrid">
+        <div class="gfgGrid">Home</div>
+        <div class="gfgGrid">Read</div>
+        <div class="gfgGrid">Write</div>
+        <div class="gfgGrid">About Us</div>
+        <div class="gfgGrid">Contact Us</div>
+        <div class="gfgGrid">Privacy Policy</div>
+      </div>
+
+      <p>properties of grid</p>
+      <br /><br />
+      <span> <b> display: grid: </b> show elements in grid mode.</span>
+      <br /><br />
+
+      <span>
+        <b>grid-template-columns: 60px 60px; : </b> specifies how many columns
+        have in the grid here is two with 60px width.
+      </span>
+      <br /><br />
+
+      <span>
+        <b> grid-template-rows: auto </b> : specifies the row in grid.
+      </span>
+      <br /><br />
+      <span> <b> gap</b> : give margin to the element. </span>
+      <br /><br />
+      <span>
+        <b> grid-auto-columns: </b> : set the coloumns auto
+        |max-content|min-content|fit-content()|length|%|initial|inherit;
+      </span>
+      <br /><br />
+
+      <div class="containerG">
+        <div id="oneg">1</div>
+        <div id="twog">2</div>
+        <div id="threeg">3</div>
+        <div id="fourg">4</div>
+        <div id="fiveg">5</div>
+      </div>
+
+      <span>
+        <b> grid-row </b> : set up an element start and end rowwise. see to box1
+      </span>
+      <br /><br />
+
+      <span>
+        <b>grid-column: </b> set up an element start and end end rowwise. see
+        box2
+      </span>
+      <br /><br />
+
+      <div class="containerGG">
+        <div id="onegg">1</div>
+        <div id="twogg">2</div>
+        <div id="threegg">3</div>
+        <div id="fourgg">4</div>
+        <div id="fivegg">5</div>
+      </div>
+    </div>
+  </body>
+</html>
